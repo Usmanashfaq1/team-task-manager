@@ -1,0 +1,60 @@
+# ==========================
+# Backend (Node.js)
+# ==========================
+backend/node_modules/
+backend/.env
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+backend/package-lock.json
+backend/yarn.lock
+backend/dist/
+backend/build/
+
+# ==========================
+# Frontend (React)
+# ==========================
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/build/
+frontend/dist/
+/frontend/package-lock.json
+/frontend/out/
+
+# ==========================
+# PostgreSQL / Database
+# ==========================
+# Ignore local DB files or dumps
+*.sql
+*.sqlite
+*.db
+backend/pgdata/
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+*.log.*
+
+# ==========================
+# OS / Editor
+# ==========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================
+# Misc / Coverage
+# ==========================
+coverage/
